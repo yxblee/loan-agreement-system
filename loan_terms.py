@@ -1,6 +1,6 @@
 """Validate loan agreement terms from the hand-checked answer key CSV.
 
-Rules are documented in loan_terms_rules.md.
+Rules are documented in README.md.
 """
 
 import csv
